@@ -1,0 +1,4 @@
+1 Budi Truk 120 80 Jakarta Bandung 150 8
+2 Joko Bus 200 130 Surabaya Malang 90 5
+3 Andi Truk 150 60 Medan Kisaran 120 7
+4 Sigit Bus 250 160 Bali Gianyar 65 4
